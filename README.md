@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pixel Adventure
  
 ![Godot](https://img.shields.io/badge/Godot-4.7-478CBF?logo=godotengine&logoColor=white)
@@ -91,3 +92,6 @@ Full details are in [CREDITS.md](CREDITS.md).
  
 The code is released under the [MIT License](LICENSE). Art and audio keep the terms listed in [CREDITS.md](CREDITS.md) and are not covered by the MIT license.
  
+=======
+# kel-game
+>>>>>>> 804840d2b2b26b54abb39f7f41615aeaad567bfe
