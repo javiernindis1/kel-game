@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://b8i4fbnvyvs4d"]
+
+[ext_resource type="Script" uid="uid://c76pmqf54rnb0" path="res://scripts/Entities/Hazards/fire.gd" id="1_dabsk"]
+[ext_resource type="Texture2D" uid="uid://dtjahhqb8hmwr" path="res://assets/Traps/Fire/Off.png" id="1_qx2w3"]
+[ext_resource type="Texture2D" uid="uid://cv2mepsjfolkl" path="res://assets/Traps/Fire/On (16x32).png" id="2_dabsk"]
+[ext_resource type="Script" uid="uid://2xvgdeigxbtv" path="res://scripts/Entities/Hazards/hazard.gd" id="3_o7liq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ri06"]
+size = Vector2(15, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o7liq"]
+atlas = ExtResource("2_dabsk")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_otgip"]
+atlas = ExtResource("2_dabsk")
+region = Rect2(16, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xs4jm"]
+atlas = ExtResource("2_dabsk")
+region = Rect2(32, 0, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o7liq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qx2w3")
+}],
+"loop": 0,
+"name": &"off",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o7liq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_otgip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xs4jm")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_od7ix"]
+size = Vector2(10, 14)
+
+[node name="Fire" type="StaticBody2D" unique_id=1689757717]
+script = ExtResource("1_dabsk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1661422190]
+position = Vector2(-0.5, 8)
+shape = SubResource("RectangleShape2D_2ri06")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=93120184]
+sprite_frames = SubResource("SpriteFrames_o7liq")
+animation = &"on"
+
+[node name="Timer" type="Timer" parent="." unique_id=379505009]
+
+[node name="Hazard" type="Area2D" parent="." unique_id=1222674965]
+collision_mask = 2
+script = ExtResource("3_o7liq")
+metadata/_custom_type_script = "uid://2xvgdeigxbtv"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazard" unique_id=1882975275]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_od7ix")
+
+[node name="Timer" type="Timer" parent="Hazard" unique_id=79465652]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Hazard" to="Hazard" method="_on_body_entered"]
+[connection signal="timeout" from="Hazard/Timer" to="Hazard" method="_on_timer_timeout"]

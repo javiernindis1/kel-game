@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AchievementDef" format=3 uid="uid://dtuj5h0eh8oye"]
+
+[ext_resource type="Texture2D" uid="uid://cwqpv28r7xcbk" path="res://assets/Fruits/Strawberry.png" id="1_i5ykd"]
+[ext_resource type="Script" uid="uid://556k6om075l8" path="res://scripts/UI/achievement_def.gd" id="2_cjhhv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r08q0"]
+atlas = ExtResource("1_i5ykd")
+region = Rect2(0, 0, 32, 32)
+
+[resource]
+script = ExtResource("2_cjhhv")
+id = "strawberry_50"
+title = "Berry Impressive"
+description = "Collect 50 strawberries. Smooth, no thorns, all charm."
+icon = SubResource("AtlasTexture_r08q0")

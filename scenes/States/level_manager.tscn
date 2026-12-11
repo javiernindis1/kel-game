@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c6qscfb2rmeyl"]
+
+[ext_resource type="Script" uid="uid://cbycgwwewex87" path="res://scripts/States/level_manager.gd" id="1_wgd3y"]
+
+[node name="LevelManager" type="Node" unique_id=360763231]
+script = ExtResource("1_wgd3y")

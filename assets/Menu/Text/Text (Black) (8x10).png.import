@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://dgypmietdh25c"
+path="res://.godot/imported/Text (Black) (8x10).png-eccde24b9ca8f9d950cc5f7639126015.fontdata"
+
+[deps]
+
+source_file="res://assets/Menu/Text/Text (Black) (8x10).png"
+dest_files=["res://.godot/imported/Text (Black) (8x10).png-eccde24b9ca8f9d950cc5f7639126015.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("65-90", "20-23", "48-57", "46", "44", "58", "63", "33", "40", "41", "43", "45", "32")
+kerning_pairs=PackedStringArray()
+columns=10
+rows=5
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=1

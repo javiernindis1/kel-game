@@ -1,0 +1,100 @@
+[gd_scene format=4 uid="uid://cjievdmtuyvix"]
+
+[ext_resource type="PackedScene" uid="uid://drgf0f6ypprio" path="res://scenes/Levels/level.tscn" id="1_00yhp"]
+[ext_resource type="PackedScene" uid="uid://dqk88coqenhgw" path="res://scenes/Entities/Hazards/spikes.tscn" id="2_v2t7r"]
+[ext_resource type="PackedScene" uid="uid://dnwldnf45llqh" path="res://scenes/Entities/Hazards/saw.tscn" id="4_6hfsv"]
+[ext_resource type="PackedScene" uid="uid://c2c1xg1ce411k" path="res://scenes/Entities/collectable.tscn" id="4_xv6mf"]
+
+[node name="Level03" unique_id=1923209002 instance=ExtResource("1_00yhp")]
+
+[node name="LevelManager" parent="." index="0" unique_id=360763231]
+level_id = 3
+
+[node name="Background" parent="." index="1" unique_id=1374281801]
+background_color = 3
+
+[node name="Saw" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="0" unique_id=163198326 instance=ExtResource("4_6hfsv")]
+position = Vector2(-254, -143)
+points = PackedVector2Array(255, -143)
+duration = 4.0
+
+[node name="Saw2" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="1" unique_id=487241486 instance=ExtResource("4_6hfsv")]
+position = Vector2(-90, 20)
+points = PackedVector2Array(-90, 85)
+
+[node name="Saw3" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="2" unique_id=458687557 instance=ExtResource("4_6hfsv")]
+position = Vector2(10, 85)
+points = PackedVector2Array(10, 20)
+
+[node name="Saw4" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="3" unique_id=60360431 instance=ExtResource("4_6hfsv")]
+position = Vector2(125, 20)
+points = PackedVector2Array(125, 85)
+
+[node name="Spikes" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="4" unique_id=669338303 instance=ExtResource("2_v2t7r")]
+position = Vector2(-264, 96)
+
+[node name="Spikes2" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="5" unique_id=1534935930 instance=ExtResource("2_v2t7r")]
+position = Vector2(-169, 144)
+length = 7
+
+[node name="Spikes3" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="6" unique_id=303438778 instance=ExtResource("2_v2t7r")]
+position = Vector2(104, 144)
+length = 4
+
+[node name="Spikes4" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="7" unique_id=305576148 instance=ExtResource("2_v2t7r")]
+position = Vector2(216, 144)
+length = 4
+
+[node name="Spikes5" parent="Hazards" parent_id_path=PackedInt32Array(1328419987) index="8" unique_id=830500630 instance=ExtResource("2_v2t7r")]
+position = Vector2(-8, 144)
+length = 4
+
+[node name="Collectable" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="0" unique_id=310779860 instance=ExtResource("4_xv6mf")]
+position = Vector2(-257, 61)
+fruit_name = 3
+
+[node name="Collectable2" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="1" unique_id=1014409299 instance=ExtResource("4_xv6mf")]
+position = Vector2(-128, -34)
+
+[node name="Collectable3" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="2" unique_id=2023790404 instance=ExtResource("4_xv6mf")]
+position = Vector2(-48, -34)
+
+[node name="Collectable4" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="3" unique_id=32679862 instance=ExtResource("4_xv6mf")]
+position = Vector2(31, -34)
+
+[node name="Collectable5" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="4" unique_id=1429209730 instance=ExtResource("4_xv6mf")]
+position = Vector2(112, -34)
+
+[node name="Collectable6" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="5" unique_id=1943647141 instance=ExtResource("4_xv6mf")]
+position = Vector2(192, -34)
+
+[node name="Collectable7" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="6" unique_id=874296438 instance=ExtResource("4_xv6mf")]
+position = Vector2(-197, -97)
+fruit_name = 4
+
+[node name="Collectable8" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="7" unique_id=974781957 instance=ExtResource("4_xv6mf")]
+position = Vector2(-174, -97)
+fruit_name = 4
+
+[node name="Collectable9" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="8" unique_id=1557111647 instance=ExtResource("4_xv6mf")]
+position = Vector2(-185, -117)
+fruit_name = 4
+
+[node name="Collectable10" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="9" unique_id=304732250 instance=ExtResource("4_xv6mf")]
+position = Vector2(-231, -123)
+fruit_name = 4
+
+[node name="Collectable11" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="10" unique_id=833550888 instance=ExtResource("4_xv6mf")]
+position = Vector2(185, 87)
+
+[node name="Collectable12" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="11" unique_id=987772761 instance=ExtResource("4_xv6mf")]
+position = Vector2(74, 78)
+
+[node name="Collectable13" parent="Collectables" parent_id_path=PackedInt32Array(941163762) index="12" unique_id=1074647101 instance=ExtResource("4_xv6mf")]
+position = Vector2(-38, 110)
+
+[node name="TileMap" parent="." index="4" unique_id=368368994]
+tile_map_data = PackedByteArray("AADu//b/AAADAAQAAADu//f/AAACAAUAAADu//j/AAACAAUAAADu//n/AAACAAUAAADu//r/AAACAAUAAADu//v/AAACAAUAAADu//z/AAACAAUAAADu//3/AAACAAUAAADu//7/AAACAAUAAADu////AAACAAUAAADu/wAAAAACAAUAAADu/wEAAAACAAUAAADu/wIAAAACAAUAAADu/wMAAAACAAUAAADu/wQAAAACAAUAAADu/wUAAAADAAUAAADu/wYAAAAGAAAAAADu/wcAAAAGAAEAAADu/wgAAAAGAAEAAADv/wYAAAAHAAAAAADv/wcAAAAHAAEAAADv/wgAAAAHAAEAAADw/wYAAAAHAAAAAADw/wcAAAAHAAEAAADw/wgAAAAHAAEAAADx/wEAAAAGAAAAAADx/wIAAAAGAAEAAADx/wMAAAAGAAEAAADx/wQAAAAGAAEAAADx/wUAAAAGAAEAAADx/wYAAAAKAAEAAADx/wcAAAAJAAEAAADx/wgAAAAHAAEAAADy/wEAAAAHAAAAAADy/wIAAAAHAAEAAADy/wMAAAAHAAEAAADy/wQAAAAHAAEAAADy/wUAAAAHAAEAAADy/wYAAAAHAAEAAADy/wcAAAAHAAAAAADy/wgAAAAHAAEAAADz/wEAAAAHAAAAAADz/wIAAAAHAAEAAADz/wMAAAAHAAEAAADz/wQAAAAHAAEAAADz/wUAAAAHAAEAAADz/wYAAAAHAAEAAADz/wcAAAAIAAAAAADz/wgAAAAIAAEAAAD0/wEAAAAIAAAAAAD0/wIAAAAIAAEAAAD0/wMAAAAIAAEAAAD0/wQAAAAIAAEAAAD0/wUAAAAIAAEAAAD0/wYAAAAIAAEAAAD0/wcAAAAIAAEAAAD0/wgAAAAIAAEAAAARAPb/AAADAAUAADARAPf/AAAAAAUAAAARAPj/AAAAAAUAAAARAPn/AAAAAAUAAAARAPr/AAAAAAUAAAARAPv/AAAAAAUAAAARAPz/AAAAAAUAAAARAP3/AAAAAAUAAAARAP7/AAAAAAUAAAARAAAAAAAAAAUAAAARAAEAAAAAAAUAAAARAAIAAAAAAAUAAAARAAMAAAAAAAUAAAARAAQAAAAAAAUAAAARAAUAAAAAAAUAAAARAAYAAAAAAAUAAAARAAcAAAAAAAUAAAARAAgAAAAAAAUAAADu/wkAAAAGAAIAAADv//b/AAABAAYAAADv/wkAAAAHAAIAAADw//b/AAABAAYAAADw/wkAAAAIAAIAAADx//b/AAABAAYAAADx/wkAAAADAAQAACDy//b/AAABAAYAAADy/wkAAAABAAQAAADz//b/AAABAAYAAADz/wkAAAABAAQAAAD0//b/AAABAAYAAAD0/wkAAAABAAQAAAD1//b/AAABAAYAAAD1/wkAAAABAAQAAAD2//b/AAABAAYAAAD2/wkAAAABAAQAAAD3//b/AAABAAYAAAD3/wkAAAABAAQAAAD4//b/AAABAAYAAAD4/wkAAAABAAQAAAD5//b/AAABAAYAAAD5/wkAAAABAAQAAAD6//b/AAABAAYAAAD6/wkAAAABAAQAAAD7//b/AAABAAYAAAD7/wkAAAABAAQAAAD8//b/AAABAAYAAAD8/wkAAAABAAQAAAD9//b/AAABAAYAAAD9/wkAAAABAAQAAAD+//b/AAABAAYAAAD+/wkAAAABAAQAAAD///b/AAABAAYAAAD//wkAAAABAAQAAAAAAPb/AAABAAYAAAAAAAkAAAABAAQAAAABAPb/AAABAAYAAAABAAkAAAABAAQAAAACAPb/AAABAAYAAAACAAkAAAABAAQAAAADAPb/AAABAAYAAAADAAkAAAABAAQAAAAEAPb/AAABAAYAAAAEAAkAAAABAAQAAAAFAPb/AAABAAYAAAAFAAkAAAABAAQAAAAGAPb/AAABAAYAAAAGAAkAAAABAAQAAAAHAPb/AAABAAYAAAAHAAkAAAABAAQAAAAIAPb/AAABAAYAAAAIAAkAAAABAAQAAAAJAPb/AAABAAYAAAAJAAkAAAABAAQAAAAKAPb/AAABAAYAAAAKAAkAAAABAAQAAAALAPb/AAABAAYAAAALAAkAAAABAAQAAAAMAPb/AAABAAYAAAAMAAkAAAABAAQAAAANAPb/AAABAAYAAAANAAkAAAABAAQAAAAOAPb/AAABAAYAAAAOAAkAAAABAAQAAAAPAPb/AAABAAYAAAAPAAkAAAABAAQAAAAQAPb/AAABAAYAAAAQAAkAAAABAAQAAAARAAkAAAADAAQAADD3////AAARAAEAAAD4////AAATAAEAAAD8////AAARAAEAAAD9////AAATAAEAAAABAP//AAARAAEAAAACAP//AAATAAEAAADx//n/AAANAAAAAADx//r/AAANAAEAAADx//v/AAANAAIAAADy//n/AAAOAAAAAADy//r/AAAOAAEAAADy//v/AAAOAAIAAADz//v/AAAMAAAAAAD0//v/AAANAAAAAAD1//v/AAAOAAAAAADw//n/AAAMAAAAAADw//r/AAAPAAAAAADw//v/AAAPAAIAAAAGAP//AAARAAEAAAAHAP//AAATAAEAAAALAP//AAARAAEAAAAMAP//AAATAAEAAAARAP//AAAAAAUAAAAEAAYAAAAHAAQAAAAEAAcAAAAHAAUAAAAEAAgAAAAHAAYAAAAFAAYAAAAIAAQAAAAFAAcAAAAIAAUAAAAFAAgAAAAIAAYAAAALAAcAAAAHAAQAAAALAAgAAAAHAAYAAAAMAAcAAAAIAAQAAAAMAAgAAAAIAAYAAAADAAYAAAAGAAQAAAADAAcAAAAGAAUAAAADAAgAAAAGAAYAAAAKAAcAAAAGAAQAAAAKAAgAAAAGAAYAAAD8/wgAAAAGAAQAAAD9/wgAAAAHAAQAAAD+/wgAAAAIAAQAAAA=")
+
+[node name="Player" parent="." index="5" unique_id=829502222]
+position = Vector2(-205, 7)
