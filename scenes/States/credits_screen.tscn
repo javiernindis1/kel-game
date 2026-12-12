@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://cpslo6a04ki3a"]
+
+[ext_resource type="Texture2D" uid="uid://5yw2ci7r3jys" path="res://assets/Background/sky.png" id="1_dt37u"]
+[ext_resource type="Script" uid="uid://botpm3rttfdyf" path="res://scripts/States/credits_screen.gd" id="1_rtheb"]
+[ext_resource type="Texture2D" uid="uid://bexxsdj03tmmh" path="res://assets/Menu/Buttons/Back.png" id="2_rtheb"]
+[ext_resource type="Script" uid="uid://87m606lxm7n0" path="res://scripts/UI/button.gd" id="3_1sgi5"]
+
+[node name="CreditsScreen" type="Node2D" unique_id=1749268514]
+script = ExtResource("1_rtheb")
+
+[node name="Sky" type="Sprite2D" parent="." unique_id=2004904033]
+position = Vector2(0, -5)
+texture = ExtResource("1_dt37u")
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1117713946]
+zoom = Vector2(2, 2)
+position_smoothing_enabled = true
+
+[node name="Label" type="Label" parent="." unique_id=1048565293]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -180.0
+offset_top = -121.0
+offset_right = 180.0
+offset_bottom = -91.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 30
+text = "CREDITS"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Label" unique_id=1033921399]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.3472222
+anchor_top = 6.8
+anchor_right = 2.1861112
+anchor_bottom = 12.3
+offset_left = -180.0
+offset_top = -121.0
+offset_right = 180.0
+offset_bottom = -91.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+theme_override_font_sizes/font_size = 30
+text = "230411100192 MUHAMMAD JAVIER AKMAL HADI 
+230411100098 MUHAMMAD AZHARI 
+230411100113 MUHAMMAD ILHAM ADILA ALMAFAZ 
+230411100042 MUHAMMAD ABID AYYASY 
+230411100027 M TAUFIQ TAMLAUL MIZAN
+"
+vertical_alignment = 1
+autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=54156991]
+offset_left = -280.0
+offset_top = -158.0
+offset_right = 744.0
+offset_bottom = 866.0
+scale = Vector2(0.025, 0.025)
+texture_normal = ExtResource("2_rtheb")
+script = ExtResource("3_1sgi5")
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

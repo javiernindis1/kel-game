@@ -35,3 +35,12 @@ func _on_achievements_button_pressed() -> void:
 		CONNECT_ONE_SHOT,
 	)
 	Transition.play_wipe_in()
+
+
+func _on_credits_button_pressed() -> void:
+	Transition.wipe_in_finished.connect(
+		func():
+			get_tree().change_scene_to_file("res://scenes/States/credits_screen.tscn"),
+		CONNECT_ONE_SHOT,
+	)
+	Transition.play_wipe_in()
