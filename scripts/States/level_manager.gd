@@ -27,7 +27,9 @@ func get_level_dimensions() -> Dictionary[String, Vector2]:
 func _ready() -> void:
 	get_tree().paused = false
 	Transition.play_wipe_out()
-
+	%PauseButton.pressed.connect(_on_pause_button_pressed)
+	
+	
 	_finish_menu = FINISH_MENU_SCENE.instantiate()
 	add_child(_finish_menu)
 	_finish_menu.configure_for_level(level_id)
@@ -105,6 +107,10 @@ func _pause_game() -> void:
 	get_tree().paused = true
 	_pause_menu.show_menu()
 
+func _on_pause_button_pressed() -> void:
+	if _is_completed or _pause_menu.visible:
+		return
+	_pause_game()
 
 func _resume_game() -> void:
 	_pause_menu.hide_menu()

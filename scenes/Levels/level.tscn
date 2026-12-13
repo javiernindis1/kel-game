@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://ci37utmjka5gm" path="res://assets/Terrain/Terrain (16x16).png" id="3_0b4ue"]
 [ext_resource type="PackedScene" uid="uid://dilwwiny82ctp" path="res://scenes/Entities/player.tscn" id="3_f2txt"]
 [ext_resource type="Script" uid="uid://8m3laetht8c6" path="res://scripts/Entities/camera.gd" id="5_fsqur"]
+[ext_resource type="Script" uid="uid://87m606lxm7n0" path="res://scripts/UI/button.gd" id="7_87hxj"]
+[ext_resource type="Texture2D" uid="uid://djhas5djs15p3" path="res://assets/Menu/Buttons/Pause.png" id="8_he7fi"]
 [ext_resource type="Texture2D" uid="uid://drlt0bsfsfp0" path="res://assets/Menu/Buttons/Play.png" id="9_he7fi"]
 [ext_resource type="Script" uid="uid://brb80iq7jma5t" path="res://scripts/UI/touch_button.gd" id="10_42npc"]
 
@@ -372,3 +374,14 @@ passby_press = true
 action = "jump"
 visibility_mode = 1
 script = ExtResource("10_42npc")
+
+[node name="PauseButton" type="TextureButton" parent="CanvasLayer" unique_id=1603750509]
+unique_name_in_owner = true
+offset_left = 1084.0
+offset_top = 18.0
+offset_right = 2108.0
+offset_bottom = 1042.0
+scale = Vector2(0.05, 0.05)
+focus_mode = 0
+texture_normal = ExtResource("8_he7fi")
+script = ExtResource("7_87hxj")

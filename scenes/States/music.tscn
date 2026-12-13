@@ -4,5 +4,5 @@
 
 [node name="Music" type="AudioStreamPlayer" unique_id=752459288]
 stream = ExtResource("1_05ggv")
-volume_db = -20.0
+volume_db = -10.0
 autoplay = true
