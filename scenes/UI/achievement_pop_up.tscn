@@ -49,6 +49,6 @@ visible = false
 
 [node name="SFX" type="AudioStreamPlayer" parent="." unique_id=244150020]
 stream = ExtResource("4_ypuq6")
-volume_db = -18.0
+volume_db = -10.0
 
 [editable path="AchievementBadge"]
